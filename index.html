@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area of a triangle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>◇ Samcrown Geometry & Health Calculators</h1>
+            <p class="subtitle">Calculate areas of various shapes and your Body Mass Index.</p>
+        </header>
+
+        <div class="calculator-grid">
+            <div class="card">
+                <h2>▲ Area of a Triangle</h2>
+                <div class="input-group">
+                    <label for="base">Base:</label>
+                    <input type="number" id="base" placeholder="Enter base">
+                </div>
+                <div class="input-group">
+                    <label for="height">Height:</label>
+                    <input type="number" id="height" placeholder="Enter height">
+                </div>
+                <button id="calculateTriangleAreaButton" onclick="calculateArea()">Calculate</button>
+                <p class="result-text" id="result"></p>
+            </div>
+
+            <div class="card">
+                <h2>▢ Area of a Square</h2>
+                <div class="input-group">
+                    <label for="sideLength">Side Length:</label>
+                    <input type="number" placeholder="Enter Side Length" id="sideLength">
+                </div>
+                <button id="calculateSquareAreaButton" onclick="calculateSquareArea()">Calculate</button>
+                <p class="result-text" id="squareResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>● Area of a Circle</h2>
+                <div class="input-group">
+                    <label for="radius">Radius:</label>
+                    <input type="number" placeholder="Enter radius (e.g 5)" id="radius">
+                </div>
+                <button id="calculateCircleAreaButton" onclick="calculateCircleArea()">Calculate</button>
+                <p class="result-text" id="circleResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>◇ Area of a Quadrilateral</h2>
+                <div class="input-group">
+                    <label for="quadrilateralDiagonal1">Diagonal 1:</label>
+                    <input type="number" placeholder="Enter diagonal 1" id="quadrilateralDiagonal1">
+                </div>
+                <div class="input-group">
+                    <label for="quadrilateralDiagonal2">Diagonal 2:</label>
+                    <input type="number" placeholder="Enter diagonal 2" id="quadrilateralDiagonal2">
+                </div>
+                <button id="calculateQuadrilateralAreaButton" onclick="calculateQuadrilateralArea()">Calculate</button>
+                <p class="result-text" id="quadrilateralResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>▭ Area of a Parallelogram</h2>
+                <div class="input-group">
+                    <label for="parallelogramBase">Base:</label>
+                    <input type="number" placeholder="Enter base" id="parallelogramBase">
+                </div>
+                <div class="input-group">
+                    <label for="parallelogramHeight">Height:</label>
+                    <input type="number" placeholder="Enter height" id="parallelogramHeight">
+                </div>
+                <button id="calculateParellelogramAreaButton" onclick="calculateParallelogramArea()">Calculate</button>
+                <p class="result-text" id="parallelogramResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>⫙ Area of Trapezium</h2>
+                <div class="input-group">
+                    <label for="trapeziumBase1">Base 1:</label>
+                    <input type="number" placeholder="Enter base 1" id="trapeziumBase1">
+                </div>
+                <div class="input-group">
+                    <label for="trapeziumBase2">Base 2:</label>
+                    <input type="number" placeholder="Enter base 2" id="trapeziumBase2">
+                </div>
+                <div class="input-group">
+                    <label for="trapeziumHeight">Height:</label>
+                    <input type="number" placeholder="Enter height" id="trapeziumHeight">
+                </div>
+                <button id="calculateTrapeziumAreaButton" onclick="calculateTrapeziumArea()">Calculate</button>
+                <p class="result-text" id="trapeziumResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>◆ Area of a Rhombus</h2>
+                <div class="input-group">
+                    <label for="rhombusDiagonalP">Diagonal P:</label>
+                    <input type="number" placeholder="Enter diagonal p" id="rhombusDiagonalP">
+                </div>
+                <div class="input-group">
+                    <label for="rhombusDiagonalQ">Diagonal Q:</label>
+                    <input type="number" placeholder="Enter diagonal q" id="rhombusDiagonalQ">
+                </div>
+                <button id="calculateRhombusAreaButton" onclick="calculateRhombusArea()">Calculate</button>
+                <p class="result-text" id="rhombusResult"></p>
+            </div>
+
+            <div class="card">
+                <h2>⚖ Body Mass Index (BMI)</h2>
+                <div class="input-group">
+                    <label for="massIndex">Body Mass (kg):</label>
+                    <input type="number" placeholder="Enter Body mass" id="massIndex">
+                </div>
+                <div class="input-group">
+                    <label for="heightIndex">Body Height (m):</label>
+                    <input type="number" placeholder="Enter Body Height " id="heightIndex">
+                </div>
+                <button id="calculateResultBMIIndex" onclick="calculateBMI()">Calculate</button>
+                <p class="result-text" id="BMIResult"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
